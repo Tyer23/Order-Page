@@ -52,40 +52,40 @@ The application uses two tables:
 
 - `table_admin` — stores admin details
   
-**'orders'**: 
+```sql
 CREATE TABLE orders (
-    Order_id INT AUTO_INCREMENT PRIMARY KEY,
-    Order_time DATETIME NOT NULL,
-    Fname VARCHAR(50) NOT NULL,
-    Lname VARCHAR(50) NOT NULL,
+    Order_id     INT AUTO_INCREMENT PRIMARY KEY,
+    Order_time   DATETIME NOT NULL,
+    Fname        VARCHAR(50) NOT NULL,
+    Lname        VARCHAR(50) NOT NULL,
     contactemail VARCHAR(100) NOT NULL,
-    str_addr VARCHAR(255),
-    suburb VARCHAR(100),
-    state VARCHAR(50),
-    postcode VARCHAR(10),
-    phonenumber VARCHAR(20),
-    contact VARCHAR(20),
-    Types VARCHAR(50),
-    Menu VARCHAR(100),
-    qty INT,
-    Order_cost DECIMAL(10,2),
-    features TEXT,
+    str_addr     VARCHAR(255),
+    suburb       VARCHAR(100),
+    state        VARCHAR(50),
+    postcode     VARCHAR(10),
+    phonenumber  VARCHAR(20),
+    contact      VARCHAR(20),
+    Types        VARCHAR(50),
+    Menu         VARCHAR(100),
+    qty          INT,
+    Order_cost   DECIMAL(10,2),
+    features     TEXT,
     Order_status VARCHAR(30),
-    delivery VARCHAR(20),
-    CCtype VARCHAR(30),
-    CCname VARCHAR(100),
-    CCnumber VARCHAR(30),
-    months VARCHAR(10),
-    years VARCHAR(10),
-    cvv VARCHAR(10)
+    delivery     VARCHAR(20),
+    CCtype       VARCHAR(30),
+    CCname       VARCHAR(100),
+    CCnumber     VARCHAR(30),
+    months       VARCHAR(10),
+    years        VARCHAR(10),
+    cvv          VARCHAR(10)
 );
 
-**'table_admin':**
 CREATE TABLE table_admin (
-    id INT AUTO_INCREMENT PRIMARY KEY,
+    id       INT AUTO_INCREMENT PRIMARY KEY,
     Username VARCHAR(50) NOT NULL UNIQUE,
-    Pass VARCHAR(255) NOT NULL
+    Pass     VARCHAR(255) NOT NULL
 );
+```
 
 
 
